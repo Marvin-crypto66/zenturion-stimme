@@ -1,7 +1,7 @@
 {
-  "stand": "2026-11-28T20:14:59Z",
-  "lagesatz": "99 Follower, heute lief das Reel zum Jahresrückblick. Morgen um 19 Uhr folgt ein Karussell.",
-  "parole": "Wer langsam zieht, zieht die Linie gerade.",
+  "stand": "2026-11-29T06:17:20Z",
+  "lagesatz": "99 Follower, heute um 19 Uhr geht das Karussell zum Wort aus der Gegend raus, sonst wartet nichts.",
+  "parole": "Feine Linien brauchen Zeit, nicht Eile.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": 0,
@@ -31,7 +31,7 @@
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-11-28T06:22:00Z"
+      "zuletzt": "2026-11-29T06:17:20Z"
     },
     {
       "name": "Tagesrunde",
@@ -46,7 +46,7 @@
     {
       "name": "Chronist",
       "status": "ok",
-      "zuletzt": "2026-11-27T22:16:00Z"
+      "zuletzt": "2026-11-28T22:16:00Z"
     },
     {
       "name": "Veröffentlicher",
@@ -86,7 +86,7 @@
     {
       "name": "Gehirn-Ansicht",
       "status": "ok",
-      "zuletzt": "2026-11-28T05:55:32Z"
+      "zuletzt": "2026-11-29T05:55:07Z"
     }
   ]
 }
