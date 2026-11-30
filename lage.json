@@ -1,7 +1,7 @@
 {
-  "stand": "2026-11-29T20:14:52Z",
-  "lagesatz": "99 Follower, heute lief das Karussell zum Wort aus der Gegend, der nächste Post kommt Dienstag um 19 Uhr, nichts wartet.",
-  "parole": "Eine ruhige Hand zieht die Linie, die bleibt.",
+  "stand": "2026-11-30T06:15:19Z",
+  "lagesatz": "99 Follower, ruhig. Morgen um 19 Uhr kommt das Reel „wie viel du über dein zeichen erzählst“, alle Agenten bereit.",
+  "parole": "Wer langsam zieht, zieht die Linie nur einmal.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": 0,
@@ -29,24 +29,24 @@
   },
   "legion": [
     {
-      "name": "Kommandant",
-      "status": "ok",
-      "zuletzt": "2026-11-29T20:14:52Z"
-    },
-    {
       "name": "Tagesrunde",
       "status": "ok",
       "zuletzt": "2026-11-29T16:56:00Z"
     },
     {
-      "name": "Content-Planer",
+      "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-11-29T10:54:30Z"
+      "zuletzt": "2026-11-29T20:14:52Z"
     },
     {
       "name": "Chronist",
       "status": "ok",
-      "zuletzt": "2026-11-28T22:16:00Z"
+      "zuletzt": "2026-11-29T22:18:00Z"
+    },
+    {
+      "name": "Content-Planer",
+      "status": "ok",
+      "zuletzt": "2026-11-29T10:54:30Z"
     },
     {
       "name": "Veröffentlicher",
@@ -86,7 +86,7 @@
     {
       "name": "Gehirn-Ansicht",
       "status": "ok",
-      "zuletzt": "2026-11-29T05:55:07Z"
+      "zuletzt": "2026-11-30T05:56:58Z"
     }
   ]
 }
