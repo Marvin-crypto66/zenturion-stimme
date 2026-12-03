@@ -1,17 +1,13 @@
 {
-  "stand": "2026-12-03T06:14:56Z",
-  "lagesatz": "99 Follower, ruhig. Heute um 19 Uhr kommt das Karussell „stelle und feine linien“, alle Agenten bereit.",
-  "parole": "Eine ruhige Hand zieht die Linie, die bleibt.",
+  "stand": "2026-12-03T20:17:10Z",
+  "lagesatz": "99 Follower, ruhig. Nächster Post am Samstag um 19 Uhr: „fingerabdruck als zeichen“, alle Agenten bereit.",
+  "parole": "Wer langsam zieht, zieht gerade.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": 0,
-  "reach_30d": 322,
-  "views_30d": 3113,
+  "reach_30d": 301,
+  "views_30d": 3015,
   "naechste_posts": [
-    {
-      "slot_at": "2026-12-03T18:00:00Z",
-      "titel": "stelle und feine linien"
-    },
     {
       "slot_at": "2026-12-05T18:00:00Z",
       "titel": "fingerabdruck als zeichen"
@@ -19,6 +15,10 @@
     {
       "slot_at": "2026-12-06T18:00:00Z",
       "titel": "erste nachricht, was hineingehört"
+    },
+    {
+      "slot_at": "2026-12-08T18:00:00Z",
+      "titel": "was dich an einen menschen erinnert"
     }
   ],
   "jubilaeum": {
@@ -27,66 +27,5 @@
     "gesamt": 8,
     "vergeben": []
   },
-  "legion": [
-    {
-      "name": "Kommandant",
-      "status": "ok",
-      "zuletzt": "2026-12-02T20:19:30Z"
-    },
-    {
-      "name": "Tagesrunde",
-      "status": "ok",
-      "zuletzt": "2026-12-02T16:55:40Z"
-    },
-    {
-      "name": "Chronist",
-      "status": "ok",
-      "zuletzt": "2026-12-02T22:18:00Z"
-    },
-    {
-      "name": "Content-Planer",
-      "status": "ok",
-      "zuletzt": "2026-11-29T10:54:30Z"
-    },
-    {
-      "name": "Veröffentlicher",
-      "status": "ok",
-      "zuletzt": "2026-12-01T19:51:00Z"
-    },
-    {
-      "name": "Späher",
-      "status": "ok",
-      "zuletzt": "2026-11-30T09:12:55Z"
-    },
-    {
-      "name": "Wochenbericht",
-      "status": "ok",
-      "zuletzt": "2026-11-29T18:46:00Z"
-    },
-    {
-      "name": "Schatzmeister",
-      "status": "ok",
-      "zuletzt": "2026-11-29T17:12:59Z"
-    },
-    {
-      "name": "Kommentare",
-      "status": "ok",
-      "zuletzt": "2026-12-02T19:36:08Z"
-    },
-    {
-      "name": "Stories",
-      "status": "ok",
-      "zuletzt": "2026-12-02T15:06:38Z"
-    },
-    {
-      "name": "Wachstums-Check",
-      "status": "ok",
-      "zuletzt": "2026-11-30T07:46:02Z"
-    },
-    {
-      "name": "Gehirn-Ansicht",
-      "status": "ok",
-      "zuletzt": "2026-12-03T05:56:45Z"
-    }
-  ]
+  "legion": [PLACEHOLDER]
 }
