@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-03T20:17:10Z",
-  "lagesatz": "99 Follower, ruhig. Nächster Post am Samstag um 19 Uhr: „fingerabdruck als zeichen“, alle Agenten bereit.",
-  "parole": "Wer langsam zieht, zieht gerade.",
+  "stand": "2026-12-04T06:14:43Z",
+  "lagesatz": "99 Follower, ruhige Lage. Morgen um 19 Uhr geht das Reel „fingerabdruck als zeichen“ raus.",
+  "parole": "Die feinste Linie entsteht aus der ruhigsten Hand.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": 0,
@@ -28,17 +28,65 @@
     "vergeben": []
   },
   "legion": [
-    {"name": "Kommandant", "status": "ok", "zuletzt": "2026-12-03T06:22:00Z"},
-    {"name": "Tagesrunde", "status": "ok", "zuletzt": "2026-12-03T16:55:42Z"},
-    {"name": "Content-Planer", "status": "ok", "zuletzt": "2026-12-03T10:56:23Z"},
-    {"name": "Chronist", "status": "ok", "zuletzt": "2026-12-02T22:18:00Z"},
-    {"name": "Veröffentlicher", "status": "ok", "zuletzt": "2026-12-03T19:52:00Z"},
-    {"name": "Späher", "status": "ok", "zuletzt": "2026-12-03T09:12:37Z"},
-    {"name": "Wochenbericht", "status": "ok", "zuletzt": "2026-11-29T18:46:00Z"},
-    {"name": "Schatzmeister", "status": "ok", "zuletzt": "2026-11-29T17:12:59Z"},
-    {"name": "Kommentare", "status": "ok", "zuletzt": "2026-12-03T19:36:20Z"},
-    {"name": "Stories", "status": "ok", "zuletzt": "2026-12-03T15:07:00Z"},
-    {"name": "Wachstums-Check", "status": "ok", "zuletzt": "2026-11-30T07:46:02Z"},
-    {"name": "Gehirn-Ansicht", "status": "ok", "zuletzt": "2026-12-03T05:56:45Z"}
+    {
+      "name": "Kommandant",
+      "status": "ok",
+      "zuletzt": "2026-12-03T20:22:00Z"
+    },
+    {
+      "name": "Tagesrunde",
+      "status": "ok",
+      "zuletzt": "2026-12-03T16:55:42Z"
+    },
+    {
+      "name": "Content-Planer",
+      "status": "ok",
+      "zuletzt": "2026-12-03T10:56:23Z"
+    },
+    {
+      "name": "Chronist",
+      "status": "ok",
+      "zuletzt": "2026-12-03T22:19:00Z"
+    },
+    {
+      "name": "Veröffentlicher",
+      "status": "ok",
+      "zuletzt": "2026-12-03T19:52:00Z"
+    },
+    {
+      "name": "Späher",
+      "status": "ok",
+      "zuletzt": "2026-12-03T09:12:37Z"
+    },
+    {
+      "name": "Wochenbericht",
+      "status": "ok",
+      "zuletzt": "2026-11-29T18:46:00Z"
+    },
+    {
+      "name": "Schatzmeister",
+      "status": "ok",
+      "zuletzt": "2026-11-29T17:12:59Z"
+    },
+    {
+      "name": "Kommentare",
+      "status": "ok",
+      "zuletzt": "2026-12-03T19:36:20Z"
+    },
+    {
+      "name": "Stories",
+      "status": "ok",
+      "zuletzt": "2026-12-03T15:07:00Z"
+    },
+    {
+      "name": "Wachstums-Check",
+      "status": "ok",
+      "zuletzt": "2026-11-30T07:46:02Z"
+    },
+    {
+      "name": "Gehirn-Ansicht",
+      "status": "ok",
+      "zuletzt": "2026-12-04T05:56:15Z"
+    }
   ]
 }
