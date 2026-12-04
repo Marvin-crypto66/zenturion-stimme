@@ -1,12 +1,12 @@
 {
-  "stand": "2026-12-04T06:14:43Z",
-  "lagesatz": "99 Follower, ruhige Lage. Morgen um 19 Uhr geht das Reel „fingerabdruck als zeichen“ raus.",
-  "parole": "Die feinste Linie entsteht aus der ruhigsten Hand.",
+  "stand": "2026-12-04T20:14:47Z",
+  "lagesatz": "99 Follower, alles ruhig. Morgen um 19 Uhr geht das Reel „fingerabdruck als zeichen“ raus.",
+  "parole": "Geduld ist die Linie, die man nicht sieht.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": 0,
-  "reach_30d": 301,
-  "views_30d": 3015,
+  "reach_30d": 299,
+  "views_30d": 3023,
   "naechste_posts": [
     {
       "slot_at": "2026-12-05T18:00:00Z",
@@ -31,12 +31,12 @@
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-03T20:22:00Z"
+      "zuletzt": "2026-12-04T06:20:00Z"
     },
     {
       "name": "Tagesrunde",
       "status": "ok",
-      "zuletzt": "2026-12-03T16:55:42Z"
+      "zuletzt": "2026-12-04T16:55:17Z"
     },
     {
       "name": "Content-Planer",
@@ -71,12 +71,12 @@
     {
       "name": "Kommentare",
       "status": "ok",
-      "zuletzt": "2026-12-03T19:36:20Z"
+      "zuletzt": "2026-12-04T19:36:18Z"
     },
     {
       "name": "Stories",
       "status": "ok",
-      "zuletzt": "2026-12-03T15:07:00Z"
+      "zuletzt": "2026-12-04T15:06:29Z"
     },
     {
       "name": "Wachstums-Check",
