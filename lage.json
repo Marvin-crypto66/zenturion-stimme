@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-04T20:14:47Z",
-  "lagesatz": "99 Follower, alles ruhig. Morgen um 19 Uhr geht das Reel „fingerabdruck als zeichen“ raus.",
-  "parole": "Geduld ist die Linie, die man nicht sieht.",
+  "stand": "2026-12-05T06:14:46Z",
+  "lagesatz": "99 Follower, alles ruhig. Heute um 19 Uhr geht das Reel „fingerabdruck als zeichen“ raus.",
+  "parole": "Eine ruhige Hand zieht die Linie, die bleibt.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": 0,
@@ -29,24 +29,24 @@
   },
   "legion": [
     {
-      "name": "Kommandant",
-      "status": "ok",
-      "zuletzt": "2026-12-04T06:20:00Z"
-    },
-    {
       "name": "Tagesrunde",
       "status": "ok",
       "zuletzt": "2026-12-04T16:55:17Z"
     },
     {
-      "name": "Content-Planer",
+      "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-03T10:56:23Z"
+      "zuletzt": "2026-12-04T20:20:17Z"
     },
     {
       "name": "Chronist",
       "status": "ok",
-      "zuletzt": "2026-12-03T22:19:00Z"
+      "zuletzt": "2026-12-04T22:20:00Z"
+    },
+    {
+      "name": "Content-Planer",
+      "status": "ok",
+      "zuletzt": "2026-12-03T10:56:23Z"
     },
     {
       "name": "Veröffentlicher",
@@ -86,7 +86,7 @@
     {
       "name": "Gehirn-Ansicht",
       "status": "ok",
-      "zuletzt": "2026-12-04T05:56:15Z"
+      "zuletzt": "2026-12-05T05:55:23Z"
     }
   ]
 }
