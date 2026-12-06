@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-05T20:14:50Z",
-  "lagesatz": "99 Follower, 4 Posts in 7 Tagen. Morgen um 19 Uhr kommt das Karussell „erste nachricht, was hineingehört“.",
-  "parole": "Feine Linien brauchen Zeit, nicht Eile.",
+  "stand": "2026-12-06T06:14:47Z",
+  "lagesatz": "99 Follower, 4 Posts in 7 Tagen. Heute um 19 Uhr kommt das Karussell „erste nachricht, was hineingehört“.",
+  "parole": "Eine ruhige Hand zieht die Linie, die bleibt.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": 0,
@@ -31,7 +31,7 @@
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-05T06:21:00Z"
+      "zuletzt": "2026-12-06T06:14:47Z"
     },
     {
       "name": "Tagesrunde",
@@ -46,7 +46,7 @@
     {
       "name": "Chronist",
       "status": "ok",
-      "zuletzt": "2026-12-04T22:20:00Z"
+      "zuletzt": "2026-12-05T22:18:00Z"
     },
     {
       "name": "Veröffentlicher",
@@ -86,7 +86,7 @@
     {
       "name": "Gehirn-Ansicht",
       "status": "ok",
-      "zuletzt": "2026-12-05T05:55:23Z"
+      "zuletzt": "2026-12-06T05:56:49Z"
     }
   ]
 }
