@@ -1,17 +1,13 @@
 {
-  "stand": "2026-12-06T06:14:47Z",
-  "lagesatz": "99 Follower, 4 Posts in 7 Tagen. Heute um 19 Uhr kommt das Karussell „erste nachricht, was hineingehört“.",
-  "parole": "Eine ruhige Hand zieht die Linie, die bleibt.",
+  "stand": "2026-12-06T20:14:44Z",
+  "lagesatz": "99 Follower, 4 Posts in 7 Tagen. Nächster Post Di 08.12. um 19 Uhr: Reel „was dich an einen menschen erinnert“.",
+  "parole": "Jede feine Linie beginnt mit einem langsamen Atemzug.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": 0,
-  "reach_30d": 296,
-  "views_30d": 2847,
+  "reach_30d": 363,
+  "views_30d": 2980,
   "naechste_posts": [
-    {
-      "slot_at": "2026-12-06T18:00:00Z",
-      "titel": "erste nachricht, was hineingehört"
-    },
     {
       "slot_at": "2026-12-08T18:00:00Z",
       "titel": "was dich an einen menschen erinnert"
@@ -19,6 +15,10 @@
     {
       "slot_at": "2026-12-10T18:00:00Z",
       "titel": "zwei zeichen, die zusammengehören"
+    },
+    {
+      "slot_at": "2026-12-12T18:00:00Z",
+      "titel": "fragen, die liegen bleiben"
     }
   ],
   "jubilaeum": {
@@ -29,19 +29,14 @@
   },
   "legion": [
     {
-      "name": "Kommandant",
-      "status": "ok",
-      "zuletzt": "2026-12-06T06:14:47Z"
-    },
-    {
       "name": "Tagesrunde",
       "status": "ok",
-      "zuletzt": "2026-12-05T16:56:30Z"
+      "zuletzt": "2026-12-06T16:58:30Z"
     },
     {
-      "name": "Content-Planer",
+      "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-03T10:56:23Z"
+      "zuletzt": "2026-12-06T20:14:44Z"
     },
     {
       "name": "Chronist",
@@ -49,9 +44,14 @@
       "zuletzt": "2026-12-05T22:18:00Z"
     },
     {
+      "name": "Content-Planer",
+      "status": "ok",
+      "zuletzt": "2026-12-06T10:54:17Z"
+    },
+    {
       "name": "Veröffentlicher",
       "status": "ok",
-      "zuletzt": "2026-12-05T19:51:00Z"
+      "zuletzt": "2026-12-06T19:51:00Z"
     },
     {
       "name": "Späher",
@@ -61,22 +61,22 @@
     {
       "name": "Wochenbericht",
       "status": "ok",
-      "zuletzt": "2026-11-29T18:46:00Z"
+      "zuletzt": "2026-12-06T18:47:02Z"
     },
     {
       "name": "Schatzmeister",
       "status": "ok",
-      "zuletzt": "2026-11-29T17:12:59Z"
+      "zuletzt": "2026-12-06T17:12:58Z"
     },
     {
       "name": "Kommentare",
       "status": "ok",
-      "zuletzt": "2026-12-05T19:36:05Z"
+      "zuletzt": "2026-12-06T19:36:35Z"
     },
     {
       "name": "Stories",
       "status": "ok",
-      "zuletzt": "2026-12-05T15:06:08Z"
+      "zuletzt": "2026-12-06T15:05:56Z"
     },
     {
       "name": "Wachstums-Check",
