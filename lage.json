@@ -1,12 +1,12 @@
 {
-  "stand": "2026-12-07T06:14:47Z",
+  "stand": "2026-12-07T20:14:43Z",
   "lagesatz": "99 Follower, 4 Posts in 7 Tagen. Nächster Post Di 08.12. um 19 Uhr: Reel „was dich an einen menschen erinnert“.",
-  "parole": "Eine ruhige Hand zieht die Linie, nicht die Eile.",
+  "parole": "Wer die Linie nicht drängt, dem bleibt sie lange klar.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": 0,
-  "reach_30d": 363,
-  "views_30d": 2980,
+  "reach_30d": 346,
+  "views_30d": 2881,
   "naechste_posts": [
     {
       "slot_at": "2026-12-08T18:00:00Z",
@@ -31,12 +31,12 @@
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-07T06:14:47Z"
+      "zuletzt": "2026-12-07T20:14:43Z"
     },
     {
       "name": "Tagesrunde",
       "status": "ok",
-      "zuletzt": "2026-12-06T16:58:30Z"
+      "zuletzt": "2026-12-07T16:55:25Z"
     },
     {
       "name": "Content-Planer",
@@ -56,7 +56,7 @@
     {
       "name": "Späher",
       "status": "ok",
-      "zuletzt": "2026-12-03T09:12:37Z"
+      "zuletzt": "2026-12-07T09:15:21Z"
     },
     {
       "name": "Wochenbericht",
@@ -71,17 +71,17 @@
     {
       "name": "Kommentare",
       "status": "ok",
-      "zuletzt": "2026-12-06T19:36:35Z"
+      "zuletzt": "2026-12-07T19:36:34Z"
     },
     {
       "name": "Stories",
       "status": "ok",
-      "zuletzt": "2026-12-06T15:05:56Z"
+      "zuletzt": "2026-12-07T15:06:32Z"
     },
     {
       "name": "Wachstums-Check",
       "status": "ok",
-      "zuletzt": "2026-11-30T07:46:02Z"
+      "zuletzt": "2026-12-07T07:47:00Z"
     },
     {
       "name": "Gehirn-Ansicht",
