@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-06T20:14:44Z",
+  "stand": "2026-12-07T06:14:47Z",
   "lagesatz": "99 Follower, 4 Posts in 7 Tagen. Nächster Post Di 08.12. um 19 Uhr: Reel „was dich an einen menschen erinnert“.",
-  "parole": "Jede feine Linie beginnt mit einem langsamen Atemzug.",
+  "parole": "Eine ruhige Hand zieht die Linie, nicht die Eile.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": 0,
@@ -29,24 +29,24 @@
   },
   "legion": [
     {
+      "name": "Kommandant",
+      "status": "ok",
+      "zuletzt": "2026-12-07T06:14:47Z"
+    },
+    {
       "name": "Tagesrunde",
       "status": "ok",
       "zuletzt": "2026-12-06T16:58:30Z"
     },
     {
-      "name": "Kommandant",
+      "name": "Content-Planer",
       "status": "ok",
-      "zuletzt": "2026-12-06T20:14:44Z"
+      "zuletzt": "2026-12-06T10:54:17Z"
     },
     {
       "name": "Chronist",
       "status": "ok",
-      "zuletzt": "2026-12-05T22:18:00Z"
-    },
-    {
-      "name": "Content-Planer",
-      "status": "ok",
-      "zuletzt": "2026-12-06T10:54:17Z"
+      "zuletzt": "2026-12-06T22:17:00Z"
     },
     {
       "name": "Veröffentlicher",
@@ -86,7 +86,7 @@
     {
       "name": "Gehirn-Ansicht",
       "status": "ok",
-      "zuletzt": "2026-12-06T05:56:49Z"
+      "zuletzt": "2026-12-07T05:55:19Z"
     }
   ]
 }
