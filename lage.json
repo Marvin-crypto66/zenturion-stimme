@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-07T20:14:43Z",
-  "lagesatz": "99 Follower, 4 Posts in 7 Tagen. Nächster Post Di 08.12. um 19 Uhr: Reel „was dich an einen menschen erinnert“.",
-  "parole": "Wer die Linie nicht drängt, dem bleibt sie lange klar.",
+  "stand": "2026-12-08T06:14:50Z",
+  "lagesatz": "99 Follower, 4 Posts in 7 Tagen. Heute um 19 Uhr kommt das Reel „was dich an einen menschen erinnert“.",
+  "parole": "Eine ruhige Hand zieht die Linie, nicht die Eile.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": 0,
@@ -31,7 +31,7 @@
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-07T20:14:43Z"
+      "zuletzt": "2026-12-08T06:14:50Z"
     },
     {
       "name": "Tagesrunde",
@@ -46,7 +46,7 @@
     {
       "name": "Chronist",
       "status": "ok",
-      "zuletzt": "2026-12-06T22:17:00Z"
+      "zuletzt": "2026-12-07T22:18:00Z"
     },
     {
       "name": "Veröffentlicher",
@@ -86,7 +86,7 @@
     {
       "name": "Gehirn-Ansicht",
       "status": "ok",
-      "zuletzt": "2026-12-07T05:55:19Z"
+      "zuletzt": "2026-12-08T05:55:28Z"
     }
   ]
 }
