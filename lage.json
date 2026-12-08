@@ -1,17 +1,13 @@
 {
-  "stand": "2026-12-08T06:14:50Z",
-  "lagesatz": "99 Follower, 4 Posts in 7 Tagen. Heute um 19 Uhr kommt das Reel „was dich an einen menschen erinnert“.",
-  "parole": "Eine ruhige Hand zieht die Linie, nicht die Eile.",
+  "stand": "2026-12-08T20:14:44Z",
+  "lagesatz": "99 Follower, 4 Posts in 7 Tagen. Nächster Post Donnerstag um 19 Uhr: „zwei zeichen, die zusammengehören“.",
+  "parole": "Feine Linien entstehen aus vielen stillen Wiederholungen.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": 0,
-  "reach_30d": 346,
-  "views_30d": 2881,
+  "reach_30d": 337,
+  "views_30d": 2787,
   "naechste_posts": [
-    {
-      "slot_at": "2026-12-08T18:00:00Z",
-      "titel": "was dich an einen menschen erinnert"
-    },
     {
       "slot_at": "2026-12-10T18:00:00Z",
       "titel": "zwei zeichen, die zusammengehören"
@@ -19,6 +15,10 @@
     {
       "slot_at": "2026-12-12T18:00:00Z",
       "titel": "fragen, die liegen bleiben"
+    },
+    {
+      "slot_at": "2026-12-13T18:00:00Z",
+      "titel": "ein motiv probehalber tragen"
     }
   ],
   "jubilaeum": {
@@ -31,12 +31,12 @@
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-08T06:14:50Z"
+      "zuletzt": "2026-12-08T20:14:44Z"
     },
     {
       "name": "Tagesrunde",
       "status": "ok",
-      "zuletzt": "2026-12-07T16:55:25Z"
+      "zuletzt": "2026-12-08T16:55:10Z"
     },
     {
       "name": "Content-Planer",
@@ -51,7 +51,7 @@
     {
       "name": "Veröffentlicher",
       "status": "ok",
-      "zuletzt": "2026-12-06T19:51:00Z"
+      "zuletzt": "2026-12-08T19:51:00Z"
     },
     {
       "name": "Späher",
@@ -71,12 +71,12 @@
     {
       "name": "Kommentare",
       "status": "ok",
-      "zuletzt": "2026-12-07T19:36:34Z"
+      "zuletzt": "2026-12-08T19:36:31Z"
     },
     {
       "name": "Stories",
       "status": "ok",
-      "zuletzt": "2026-12-07T15:06:32Z"
+      "zuletzt": "2026-12-08T15:06:17Z"
     },
     {
       "name": "Wachstums-Check",
