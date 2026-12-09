@@ -1,12 +1,12 @@
 {
-  "stand": "2026-12-09T06:15:41Z",
-  "lagesatz": "99 Follower, 4 Posts in 7 Tagen. Nächster Post Donnerstag um 19 Uhr: „zwei zeichen, die zusammengehören“.",
-  "parole": "Eine ruhige Hand zieht die Linie, nicht die Eile.",
+  "stand": "2026-12-09T20:14:54Z",
+  "lagesatz": "99 Follower, 4 Posts in 7 Tagen. Nächster Post morgen um 19 Uhr: „zwei zeichen, die zusammengehören“.",
+  "parole": "Jede feine Linie beginnt mit einem ruhigen Atemzug.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": 0,
-  "reach_30d": 337,
-  "views_30d": 2787,
+  "reach_30d": 342,
+  "views_30d": 2818,
   "naechste_posts": [
     {
       "slot_at": "2026-12-10T18:00:00Z",
@@ -31,12 +31,12 @@
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-08T20:14:44Z"
+      "zuletzt": "2026-12-09T06:20:00Z"
     },
     {
       "name": "Tagesrunde",
       "status": "ok",
-      "zuletzt": "2026-12-08T16:55:10Z"
+      "zuletzt": "2026-12-09T16:54:38Z"
     },
     {
       "name": "Content-Planer",
@@ -71,12 +71,12 @@
     {
       "name": "Kommentare",
       "status": "ok",
-      "zuletzt": "2026-12-08T19:36:31Z"
+      "zuletzt": "2026-12-09T19:35:53Z"
     },
     {
       "name": "Stories",
       "status": "ok",
-      "zuletzt": "2026-12-08T15:06:17Z"
+      "zuletzt": "2026-12-09T15:06:14Z"
     },
     {
       "name": "Wachstums-Check",
