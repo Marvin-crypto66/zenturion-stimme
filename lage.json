@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-11T20:15:54Z",
-  "lagesatz": "99 Follower, 4 Posts in 7 Tagen. Nächster Post Samstag um 19 Uhr: „fragen, die liegen bleiben“.",
-  "parole": "Ruhige Hände ziehen die Linie, die bleibt.",
+  "stand": "2026-12-12T06:14:48Z",
+  "lagesatz": "99 Follower, 4 Posts in 7 Tagen. Nächster Post heute um 19 Uhr: „fragen, die liegen bleiben“.",
+  "parole": "Eine feine Linie braucht mehr Geduld als Kraft.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": 0,
@@ -31,7 +31,7 @@
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-11T06:14:43Z"
+      "zuletzt": "2026-12-11T20:20:54Z"
     },
     {
       "name": "Tagesrunde",
@@ -46,7 +46,7 @@
     {
       "name": "Chronist",
       "status": "ok",
-      "zuletzt": "2026-12-10T22:13:45Z"
+      "zuletzt": "2026-12-11T22:16:00Z"
     },
     {
       "name": "Veröffentlicher",
@@ -86,7 +86,7 @@
     {
       "name": "Gehirn-Ansicht",
       "status": "ok",
-      "zuletzt": "2026-12-11T05:53:43Z"
+      "zuletzt": "2026-12-12T05:54:01Z"
     }
   ]
 }
