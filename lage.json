@@ -1,12 +1,12 @@
 {
-  "stand": "2026-12-14T06:14:58Z",
-  "lagesatz": "100 Follower, eins mehr als vor einer Woche. Am Dienstag um 19 Uhr kommt das Reel „brauch im dezember als zeichen“.",
-  "parole": "Eine Linie wird nicht schneller, nur weil man drängt.",
+  "stand": "2026-12-14T20:16:10Z",
+  "lagesatz": "100 Follower, eins mehr als vor einer Woche. Morgen um 19 Uhr kommt das Reel „brauch im dezember als zeichen“, nichts wartet auf dich.",
+  "parole": "Die feinste Linie entsteht im Atem zwischen zwei Zügen.",
   "followers": 100,
   "ziel": 1000,
   "delta_7d": 1,
-  "reach_30d": 483,
-  "views_30d": 3467,
+  "reach_30d": 489,
+  "views_30d": 3448,
   "naechste_posts": [
     {
       "slot_at": "2026-12-15T18:00:00Z",
@@ -29,24 +29,24 @@
   },
   "legion": [
     {
-      "name": "Kommandant",
-      "status": "ok",
-      "zuletzt": "2026-12-13T20:24:00Z"
-    },
-    {
       "name": "Tagesrunde",
       "status": "ok",
-      "zuletzt": "2026-12-13T16:54:31Z"
+      "zuletzt": "2026-12-14T16:57:00Z"
     },
     {
-      "name": "Content-Planer",
+      "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-13T10:53:05Z"
+      "zuletzt": "2026-12-14T06:22:00Z"
     },
     {
       "name": "Chronist",
       "status": "ok",
       "zuletzt": "2026-12-13T22:20:00Z"
+    },
+    {
+      "name": "Content-Planer",
+      "status": "ok",
+      "zuletzt": "2026-12-13T10:53:05Z"
     },
     {
       "name": "Veröffentlicher",
@@ -56,7 +56,7 @@
     {
       "name": "Späher",
       "status": "ok",
-      "zuletzt": "2026-12-10T09:16:39Z"
+      "zuletzt": "2026-12-14T09:20:00Z"
     },
     {
       "name": "Wochenbericht",
@@ -71,17 +71,17 @@
     {
       "name": "Kommentare",
       "status": "ok",
-      "zuletzt": "2026-12-13T19:36:06Z"
+      "zuletzt": "2026-12-14T19:36:15Z"
     },
     {
       "name": "Stories",
       "status": "ok",
-      "zuletzt": "2026-12-13T15:06:04Z"
+      "zuletzt": "2026-12-14T15:06:05Z"
     },
     {
       "name": "Wachstums-Check",
       "status": "ok",
-      "zuletzt": "2026-12-07T07:47:00Z"
+      "zuletzt": "2026-12-14T07:45:05Z"
     },
     {
       "name": "Gehirn-Ansicht",
