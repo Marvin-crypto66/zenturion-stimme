@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-13T20:14:54Z",
-  "lagesatz": "100 Follower erreicht, eins mehr als letzte Woche. Am Dienstag um 19 Uhr kommt das Reel „brauch im dezember als zeichen“.",
-  "parole": "Hundert feine Linien, jede mit derselben ruhigen Hand gezogen.",
+  "stand": "2026-12-14T06:14:58Z",
+  "lagesatz": "100 Follower, eins mehr als vor einer Woche. Am Dienstag um 19 Uhr kommt das Reel „brauch im dezember als zeichen“.",
+  "parole": "Eine Linie wird nicht schneller, nur weil man drängt.",
   "followers": 100,
   "ziel": 1000,
   "delta_7d": 1,
@@ -31,7 +31,7 @@
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-13T06:21:00Z"
+      "zuletzt": "2026-12-13T20:24:00Z"
     },
     {
       "name": "Tagesrunde",
@@ -46,7 +46,7 @@
     {
       "name": "Chronist",
       "status": "ok",
-      "zuletzt": "2026-12-12T22:18:00Z"
+      "zuletzt": "2026-12-13T22:20:00Z"
     },
     {
       "name": "Veröffentlicher",
@@ -86,7 +86,7 @@
     {
       "name": "Gehirn-Ansicht",
       "status": "ok",
-      "zuletzt": "2026-12-13T05:53:33Z"
+      "zuletzt": "2026-12-14T05:55:12Z"
     }
   ]
 }
