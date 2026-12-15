@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-14T20:16:10Z",
-  "lagesatz": "100 Follower, eins mehr als vor einer Woche. Morgen um 19 Uhr kommt das Reel „brauch im dezember als zeichen“, nichts wartet auf dich.",
-  "parole": "Die feinste Linie entsteht im Atem zwischen zwei Zügen.",
+  "stand": "2026-12-15T06:15:45Z",
+  "lagesatz": "100 Follower, eins mehr als vor einer Woche. Heute um 19 Uhr kommt das Reel „brauch im dezember als zeichen“.",
+  "parole": "Wer der Hand Zeit lässt, bekommt eine ruhige Linie.",
   "followers": 100,
   "ziel": 1000,
   "delta_7d": 1,
@@ -36,12 +36,12 @@
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-14T06:22:00Z"
+      "zuletzt": "2026-12-14T20:16:10Z"
     },
     {
       "name": "Chronist",
       "status": "ok",
-      "zuletzt": "2026-12-13T22:20:00Z"
+      "zuletzt": "2026-12-14T22:16:00Z"
     },
     {
       "name": "Content-Planer",
@@ -86,7 +86,7 @@
     {
       "name": "Gehirn-Ansicht",
       "status": "ok",
-      "zuletzt": "2026-12-14T05:55:12Z"
+      "zuletzt": "2026-12-15T05:56:10Z"
     }
   ]
 }
