@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-16T20:17:15Z",
-  "lagesatz": "100 Follower, einer mehr als vor einer Woche. Morgen um 19 Uhr kommt das Karussell „zeichen braucht keinen trend“.",
-  "parole": "Was bleiben soll, darf langsam entstehen.",
+  "stand": "2026-12-17T06:15:56Z",
+  "lagesatz": "100 Follower, einer mehr als vor einer Woche. Heute um 19 Uhr kommt das Karussell „zeichen braucht keinen trend“.",
+  "parole": "Die ruhige Hand kennt keine Eile.",
   "followers": 100,
   "ziel": 1000,
   "delta_7d": 1,
@@ -29,19 +29,19 @@
   },
   "legion": [
     {
-      "name": "Kommandant",
-      "status": "ok",
-      "zuletzt": "2026-12-16T06:20:14Z"
-    },
-    {
       "name": "Tagesrunde",
       "status": "ok",
       "zuletzt": "2026-12-16T16:56:09Z"
     },
     {
+      "name": "Kommandant",
+      "status": "ok",
+      "zuletzt": "2026-12-16T20:21:42Z"
+    },
+    {
       "name": "Chronist",
       "status": "ok",
-      "zuletzt": "2026-12-15T22:15:00Z"
+      "zuletzt": "2026-12-16T22:15:00Z"
     },
     {
       "name": "Content-Planer",
@@ -49,24 +49,24 @@
       "zuletzt": "2026-12-13T10:53:05Z"
     },
     {
-      "name": "Späher",
-      "status": "ok",
-      "zuletzt": "2026-12-14T09:20:00Z"
-    },
-    {
       "name": "Veröffentlicher",
       "status": "ok",
       "zuletzt": "2026-12-15T19:51:00Z"
     },
     {
-      "name": "Schatzmeister",
+      "name": "Späher",
       "status": "ok",
-      "zuletzt": "2026-12-13T17:12:50Z"
+      "zuletzt": "2026-12-14T09:20:00Z"
     },
     {
       "name": "Wochenbericht",
       "status": "ok",
       "zuletzt": "2026-12-13T18:43:02Z"
+    },
+    {
+      "name": "Schatzmeister",
+      "status": "ok",
+      "zuletzt": "2026-12-13T17:12:50Z"
     },
     {
       "name": "Kommentare",
@@ -86,7 +86,7 @@
     {
       "name": "Gehirn-Ansicht",
       "status": "ok",
-      "zuletzt": "2026-12-16T05:56:41Z"
+      "zuletzt": "2026-12-17T05:53:39Z"
     }
   ]
 }
