@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-17T20:15:45Z",
-  "lagesatz": "100 Follower, einer mehr als vor einer Woche. Das Karussell von heute ist draußen, am Samstag um 19 Uhr kommt das nächste Reel.",
-  "parole": "Feine Linien wachsen Strich für Strich.",
+  "stand": "2026-12-18T06:14:43Z",
+  "lagesatz": "100 Follower, einer mehr als vor einer Woche. Morgen um 19 Uhr kommt das Reel „mit den händen gelernt“.",
+  "parole": "Eine ruhige Hand zieht die Linie, die bleibt.",
   "followers": 100,
   "ziel": 1000,
   "delta_7d": 1,
@@ -36,12 +36,12 @@
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-17T06:22:11Z"
+      "zuletzt": "2026-12-17T20:20:30Z"
     },
     {
       "name": "Chronist",
       "status": "ok",
-      "zuletzt": "2026-12-16T22:15:00Z"
+      "zuletzt": "2026-12-17T22:15:00Z"
     },
     {
       "name": "Content-Planer",
@@ -86,7 +86,7 @@
     {
       "name": "Gehirn-Ansicht",
       "status": "ok",
-      "zuletzt": "2026-12-17T05:53:39Z"
+      "zuletzt": "2026-12-18T05:56:13Z"
     }
   ]
 }
