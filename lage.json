@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-27T19:53:34Z",
-  "lagesatz": "99 Follower, nächster Post Di 29.12. um 19 Uhr. Sechs Agenten laufen seit Tagen nicht, bitte prüfen.",
-  "parole": "Jede Linie beginnt mit einem stillen Atemzug.",
+  "stand": "2026-12-27T20:14:43Z",
+  "lagesatz": "99 Follower, nächster Post Di 29.12. um 19 Uhr; sechs Agenten laufen seit über einer Woche nicht.",
+  "parole": "Eine ruhige Hand wartet, bis die Linie bereit ist.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": null,
@@ -29,19 +29,29 @@
   },
   "legion": [
     {
-      "name": "Tagesrunde",
-      "status": "warn",
-      "zuletzt": "2026-12-27T19:49:51Z"
-    },
-    {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-27T19:53:34Z"
+      "zuletzt": "2026-12-27T20:14:43Z"
     },
     {
       "name": "Chronist",
       "status": "ok",
       "zuletzt": "2026-12-17T22:15:00Z"
+    },
+    {
+      "name": "Späher",
+      "status": "ok",
+      "zuletzt": "2026-12-17T09:14:08Z"
+    },
+    {
+      "name": "Schatzmeister",
+      "status": "ok",
+      "zuletzt": "2026-12-13T17:12:50Z"
+    },
+    {
+      "name": "Tagesrunde",
+      "status": "warn",
+      "zuletzt": "2026-12-27T19:49:51Z"
     },
     {
       "name": "Content-Planer",
@@ -54,19 +64,9 @@
       "zuletzt": "2026-12-27T19:55:00Z"
     },
     {
-      "name": "Späher",
-      "status": "ok",
-      "zuletzt": "2026-12-17T09:14:08Z"
-    },
-    {
       "name": "Wochenbericht",
       "status": "ok",
       "zuletzt": "2026-12-13T18:43:02Z"
-    },
-    {
-      "name": "Schatzmeister",
-      "status": "ok",
-      "zuletzt": "2026-12-13T17:12:50Z"
     },
     {
       "name": "Kommentare",
