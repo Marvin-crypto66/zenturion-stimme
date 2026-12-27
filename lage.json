@@ -1,24 +1,24 @@
 {
-  "stand": "2026-12-18T06:14:43Z",
-  "lagesatz": "100 Follower, einer mehr als vor einer Woche. Morgen um 19 Uhr kommt das Reel „mit den händen gelernt“.",
-  "parole": "Eine ruhige Hand zieht die Linie, die bleibt.",
-  "followers": 100,
+  "stand": "2026-12-27T19:53:34Z",
+  "lagesatz": "99 Follower, nächster Post Di 29.12. um 19 Uhr. Sechs Agenten laufen seit Tagen nicht, bitte prüfen.",
+  "parole": "Jede Linie beginnt mit einem stillen Atemzug.",
+  "followers": 99,
   "ziel": 1000,
-  "delta_7d": 1,
-  "reach_30d": 459,
-  "views_30d": 3439,
+  "delta_7d": null,
+  "reach_30d": 430,
+  "views_30d": 2967,
   "naechste_posts": [
     {
-      "slot_at": "2026-12-19T18:00:00Z",
+      "slot_at": "2026-12-29T18:00:00Z",
+      "titel": "luft um ein zeichen"
+    },
+    {
+      "slot_at": "2026-12-31T18:00:00Z",
+      "titel": "einladung: ohne vorsatz ins neue jahr"
+    },
+    {
+      "slot_at": "2027-01-02T18:00:00Z",
       "titel": "mit den händen gelernt"
-    },
-    {
-      "slot_at": "2026-12-20T18:00:00Z",
-      "titel": "was du zum termin anziehst"
-    },
-    {
-      "slot_at": "2026-12-22T18:00:00Z",
-      "titel": "bedeutung darf zum lachen sein"
     }
   ],
   "jubilaeum": {
@@ -30,13 +30,13 @@
   "legion": [
     {
       "name": "Tagesrunde",
-      "status": "ok",
-      "zuletzt": "2026-12-17T16:54:30Z"
+      "status": "warn",
+      "zuletzt": "2026-12-27T19:49:51Z"
     },
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-17T20:20:30Z"
+      "zuletzt": "2026-12-27T19:53:34Z"
     },
     {
       "name": "Chronist",
@@ -46,12 +46,12 @@
     {
       "name": "Content-Planer",
       "status": "ok",
-      "zuletzt": "2026-12-17T10:54:27Z"
+      "zuletzt": "2026-12-27T19:51:15Z"
     },
     {
       "name": "Veröffentlicher",
       "status": "ok",
-      "zuletzt": "2026-12-17T19:51:00Z"
+      "zuletzt": "2026-12-27T19:55:00Z"
     },
     {
       "name": "Späher",
@@ -71,12 +71,12 @@
     {
       "name": "Kommentare",
       "status": "ok",
-      "zuletzt": "2026-12-17T19:36:28Z"
+      "zuletzt": "2026-12-27T19:36:25Z"
     },
     {
       "name": "Stories",
       "status": "ok",
-      "zuletzt": "2026-12-17T15:06:02Z"
+      "zuletzt": "2026-12-18T15:05:52Z"
     },
     {
       "name": "Wachstums-Check",
@@ -86,7 +86,7 @@
     {
       "name": "Gehirn-Ansicht",
       "status": "ok",
-      "zuletzt": "2026-12-18T05:56:13Z"
+      "zuletzt": "2026-12-27T19:34:35Z"
     }
   ]
 }
