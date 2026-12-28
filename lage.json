@@ -1,12 +1,12 @@
 {
-  "stand": "2026-12-28T06:14:39Z",
-  "lagesatz": "99 Follower, alle Agenten laufen wieder. Nächster Post Dienstag 19 Uhr: Reel „luft um ein zeichen“.",
-  "parole": "Wer langsam zieht, muss die Linie nur einmal ziehen.",
+  "stand": "2026-12-28T20:14:44Z",
+  "lagesatz": "99 Follower, Ziel 1000. Nächster Post morgen, 29.12. um 19 Uhr: „luft um ein zeichen“. Alles ruhig.",
+  "parole": "Eine ruhige Hand braucht keinen lauten Tag.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": null,
-  "reach_30d": 430,
-  "views_30d": 2967,
+  "reach_30d": 403,
+  "views_30d": 2885,
   "naechste_posts": [
     {
       "slot_at": "2026-12-29T18:00:00Z",
@@ -30,13 +30,13 @@
   "legion": [
     {
       "name": "Tagesrunde",
-      "status": "warn",
-      "zuletzt": "2026-12-27T19:49:51Z"
+      "status": "ok",
+      "zuletzt": "2026-12-28T16:54:18Z"
     },
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-27T20:14:43Z"
+      "zuletzt": "2026-12-28T06:21:13Z"
     },
     {
       "name": "Chronist",
@@ -56,7 +56,7 @@
     {
       "name": "Späher",
       "status": "ok",
-      "zuletzt": "2026-12-27T21:51:59Z"
+      "zuletzt": "2026-12-28T09:12:27Z"
     },
     {
       "name": "Wochenbericht",
@@ -71,17 +71,17 @@
     {
       "name": "Kommentare",
       "status": "ok",
-      "zuletzt": "2026-12-27T21:52:31Z"
+      "zuletzt": "2026-12-28T19:36:32Z"
     },
     {
       "name": "Stories",
-      "status": "warn",
-      "zuletzt": "2026-12-27T21:52:49Z"
+      "status": "ok",
+      "zuletzt": "2026-12-28T15:06:01Z"
     },
     {
       "name": "Wachstums-Check",
       "status": "ok",
-      "zuletzt": "2026-12-27T21:59:58Z"
+      "zuletzt": "2026-12-28T07:45:00Z"
     },
     {
       "name": "Gehirn-Ansicht",
