@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-27T20:14:43Z",
-  "lagesatz": "99 Follower, nächster Post Di 29.12. um 19 Uhr; sechs Agenten laufen seit über einer Woche nicht.",
-  "parole": "Eine ruhige Hand wartet, bis die Linie bereit ist.",
+  "stand": "2026-12-28T06:14:39Z",
+  "lagesatz": "99 Follower, alle Agenten laufen wieder. Nächster Post Dienstag 19 Uhr: Reel „luft um ein zeichen“.",
+  "parole": "Wer langsam zieht, muss die Linie nur einmal ziehen.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": null,
@@ -29,6 +29,11 @@
   },
   "legion": [
     {
+      "name": "Tagesrunde",
+      "status": "warn",
+      "zuletzt": "2026-12-27T19:49:51Z"
+    },
+    {
       "name": "Kommandant",
       "status": "ok",
       "zuletzt": "2026-12-27T20:14:43Z"
@@ -36,22 +41,7 @@
     {
       "name": "Chronist",
       "status": "ok",
-      "zuletzt": "2026-12-17T22:15:00Z"
-    },
-    {
-      "name": "Späher",
-      "status": "ok",
-      "zuletzt": "2026-12-17T09:14:08Z"
-    },
-    {
-      "name": "Schatzmeister",
-      "status": "ok",
-      "zuletzt": "2026-12-13T17:12:50Z"
-    },
-    {
-      "name": "Tagesrunde",
-      "status": "warn",
-      "zuletzt": "2026-12-27T19:49:51Z"
+      "zuletzt": "2026-12-27T22:17:00Z"
     },
     {
       "name": "Content-Planer",
@@ -64,29 +54,39 @@
       "zuletzt": "2026-12-27T19:55:00Z"
     },
     {
+      "name": "Späher",
+      "status": "ok",
+      "zuletzt": "2026-12-27T21:51:59Z"
+    },
+    {
       "name": "Wochenbericht",
       "status": "ok",
-      "zuletzt": "2026-12-13T18:43:02Z"
+      "zuletzt": "2026-12-27T21:56:05Z"
+    },
+    {
+      "name": "Schatzmeister",
+      "status": "ok",
+      "zuletzt": "2026-12-27T21:51:58Z"
     },
     {
       "name": "Kommentare",
       "status": "ok",
-      "zuletzt": "2026-12-27T19:36:25Z"
+      "zuletzt": "2026-12-27T21:52:31Z"
     },
     {
       "name": "Stories",
-      "status": "ok",
-      "zuletzt": "2026-12-18T15:05:52Z"
+      "status": "warn",
+      "zuletzt": "2026-12-27T21:52:49Z"
     },
     {
       "name": "Wachstums-Check",
       "status": "ok",
-      "zuletzt": "2026-12-14T07:45:05Z"
+      "zuletzt": "2026-12-27T21:59:58Z"
     },
     {
       "name": "Gehirn-Ansicht",
       "status": "ok",
-      "zuletzt": "2026-12-27T19:34:35Z"
+      "zuletzt": "2026-12-28T05:56:27Z"
     }
   ]
 }
