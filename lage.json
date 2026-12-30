@@ -1,12 +1,12 @@
 {
-  "stand": "2026-12-30T06:15:53Z",
-  "lagesatz": "99 Follower, Ziel 1000. Nächster Post morgen, Do 31.12. um 19 Uhr: Reel ohne Neujahrsvorsatz.",
-  "parole": "Wer langsam zieht, zieht die Linie nur einmal.",
+  "stand": "2026-12-30T20:14:44Z",
+  "lagesatz": "99 Follower, Ziel 1000. Nächster Post morgen, Do 31.12. um 19 Uhr: Reel ohne Neujahrsvorsatz. Alles ruhig.",
+  "parole": "Eine ruhige Hand braucht kein neues Jahr, nur den nächsten Strich.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": null,
-  "reach_30d": 393,
-  "views_30d": 2790,
+  "reach_30d": 402,
+  "views_30d": 2807,
   "naechste_posts": [
     {
       "slot_at": "2026-12-31T18:00:00Z",
@@ -31,12 +31,12 @@
     {
       "name": "Tagesrunde",
       "status": "ok",
-      "zuletzt": "2026-12-29T16:55:20Z"
+      "zuletzt": "2026-12-30T16:54:45Z"
     },
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-30T06:15:53Z"
+      "zuletzt": "2026-12-30T06:20:00Z"
     },
     {
       "name": "Chronist",
@@ -71,12 +71,12 @@
     {
       "name": "Kommentare",
       "status": "ok",
-      "zuletzt": "2026-12-29T19:36:06Z"
+      "zuletzt": "2026-12-30T19:36:13Z"
     },
     {
       "name": "Stories",
       "status": "ok",
-      "zuletzt": "2026-12-29T15:07:04Z"
+      "zuletzt": "2026-12-30T15:06:06Z"
     },
     {
       "name": "Wachstums-Check",
