@@ -1,17 +1,13 @@
 {
-  "stand": "2026-12-31T06:14:42Z",
-  "lagesatz": "99 Follower, Ziel 1000. Heute um 19 Uhr kommt das Reel ohne Neujahrsvorsatz, alles ruhig.",
-  "parole": "Jede feine Linie beginnt mit einem ruhigen Atemzug.",
+  "stand": "2026-12-31T20:14:46Z",
+  "lagesatz": "99 Follower, Ziel 1000. Das Neujahrs-Reel ist raus, am Samstag um 19 Uhr folgt „mit den händen gelernt“. Nichts wartet auf dich.",
+  "parole": "Eine ruhige Hand zieht die Linie, die bleibt.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": null,
-  "reach_30d": 402,
-  "views_30d": 2807,
+  "reach_30d": 384,
+  "views_30d": 2738,
   "naechste_posts": [
-    {
-      "slot_at": "2026-12-31T18:00:00Z",
-      "titel": "einladung: ohne vorsatz ins neue jahr"
-    },
     {
       "slot_at": "2027-01-02T18:00:00Z",
       "titel": "mit den händen gelernt"
@@ -19,6 +15,10 @@
     {
       "slot_at": "2027-01-03T18:00:00Z",
       "titel": "was du zum termin anziehst"
+    },
+    {
+      "slot_at": "2027-01-05T18:00:00Z",
+      "titel": "eine vertraute handschrift"
     }
   ],
   "jubilaeum": {
@@ -31,12 +31,12 @@
     {
       "name": "Tagesrunde",
       "status": "ok",
-      "zuletzt": "2026-12-30T16:54:45Z"
+      "zuletzt": "2026-12-31T16:56:00Z"
     },
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-30T20:22:00Z"
+      "zuletzt": "2026-12-31T06:14:42Z"
     },
     {
       "name": "Chronist",
@@ -46,17 +46,17 @@
     {
       "name": "Content-Planer",
       "status": "ok",
-      "zuletzt": "2026-12-27T19:51:15Z"
+      "zuletzt": "2026-12-31T10:55:05Z"
     },
     {
       "name": "Veröffentlicher",
       "status": "ok",
-      "zuletzt": "2026-12-29T19:52:00Z"
+      "zuletzt": "2026-12-31T19:51:00Z"
     },
     {
       "name": "Späher",
       "status": "ok",
-      "zuletzt": "2026-12-28T09:12:27Z"
+      "zuletzt": "2026-12-31T09:13:42Z"
     },
     {
       "name": "Wochenbericht",
@@ -71,12 +71,12 @@
     {
       "name": "Kommentare",
       "status": "ok",
-      "zuletzt": "2026-12-30T19:36:13Z"
+      "zuletzt": "2026-12-31T19:36:00Z"
     },
     {
       "name": "Stories",
       "status": "ok",
-      "zuletzt": "2026-12-30T15:06:06Z"
+      "zuletzt": "2026-12-31T15:06:40Z"
     },
     {
       "name": "Wachstums-Check",
