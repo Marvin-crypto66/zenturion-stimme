@@ -1,12 +1,12 @@
 {
-  "stand": "2027-01-01T06:16:03Z",
-  "lagesatz": "99 Follower, Ziel 1000. Am Samstag um 19 Uhr kommt das Reel „mit den händen gelernt“, am Sonntag ein Karussell.",
-  "parole": "Das neue Jahr beginnt wie jede Linie: mit einem ruhigen ersten Zug.",
+  "stand": "2027-01-01T20:16:00Z",
+  "lagesatz": "99 Follower, Ziel 1000. Morgen um 19 Uhr kommt das Reel „mit den händen gelernt“, am Sonntag ein Karussell.",
+  "parole": "Eine feine Linie entsteht, wenn die Hand nicht drängt.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": null,
   "reach_30d": 384,
-  "views_30d": 2738,
+  "views_30d": 2844,
   "naechste_posts": [
     {
       "slot_at": "2027-01-02T18:00:00Z",
@@ -31,12 +31,12 @@
     {
       "name": "Tagesrunde",
       "status": "ok",
-      "zuletzt": "2026-12-31T16:56:00Z"
+      "zuletzt": "2027-01-01T16:54:30Z"
     },
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-31T20:14:46Z"
+      "zuletzt": "2027-01-01T06:18:48Z"
     },
     {
       "name": "Chronist",
@@ -71,12 +71,12 @@
     {
       "name": "Kommentare",
       "status": "ok",
-      "zuletzt": "2026-12-31T19:36:00Z"
+      "zuletzt": "2027-01-01T19:36:19Z"
     },
     {
       "name": "Stories",
       "status": "ok",
-      "zuletzt": "2026-12-31T15:06:40Z"
+      "zuletzt": "2027-01-01T15:07:00Z"
     },
     {
       "name": "Wachstums-Check",
