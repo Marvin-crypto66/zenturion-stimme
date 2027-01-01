@@ -1,7 +1,7 @@
 {
-  "stand": "2026-12-31T20:14:46Z",
-  "lagesatz": "99 Follower, Ziel 1000. Das Neujahrs-Reel ist raus, am Samstag um 19 Uhr folgt „mit den händen gelernt“. Nichts wartet auf dich.",
-  "parole": "Eine ruhige Hand zieht die Linie, die bleibt.",
+  "stand": "2027-01-01T06:16:03Z",
+  "lagesatz": "99 Follower, Ziel 1000. Am Samstag um 19 Uhr kommt das Reel „mit den händen gelernt“, am Sonntag ein Karussell.",
+  "parole": "Das neue Jahr beginnt wie jede Linie: mit einem ruhigen ersten Zug.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": null,
@@ -36,12 +36,12 @@
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2026-12-31T06:14:42Z"
+      "zuletzt": "2026-12-31T20:14:46Z"
     },
     {
       "name": "Chronist",
       "status": "ok",
-      "zuletzt": "2026-12-30T22:18:00Z"
+      "zuletzt": "2026-12-31T22:17:00Z"
     },
     {
       "name": "Content-Planer",
@@ -86,7 +86,7 @@
     {
       "name": "Gehirn-Ansicht",
       "status": "ok",
-      "zuletzt": "2026-12-31T05:53:56Z"
+      "zuletzt": "2027-01-01T05:53:28Z"
     }
   ]
 }
