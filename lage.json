@@ -1,7 +1,7 @@
 {
-  "stand": "2027-01-01T20:16:00Z",
-  "lagesatz": "99 Follower, Ziel 1000. Morgen um 19 Uhr kommt das Reel „mit den händen gelernt“, am Sonntag ein Karussell.",
-  "parole": "Eine feine Linie entsteht, wenn die Hand nicht drängt.",
+  "stand": "2027-01-02T06:14:48Z",
+  "lagesatz": "99 Follower, Ziel 1000. Heute um 19 Uhr kommt das Reel „mit den händen gelernt“, morgen ein Karussell.",
+  "parole": "Eine ruhige Hand zieht die Linie, die Geduld hält sie.",
   "followers": 99,
   "ziel": 1000,
   "delta_7d": null,
@@ -36,12 +36,12 @@
     {
       "name": "Kommandant",
       "status": "ok",
-      "zuletzt": "2027-01-01T06:18:48Z"
+      "zuletzt": "2027-01-01T20:20:00Z"
     },
     {
       "name": "Chronist",
       "status": "ok",
-      "zuletzt": "2026-12-31T22:17:00Z"
+      "zuletzt": "2027-01-01T22:20:00Z"
     },
     {
       "name": "Content-Planer",
@@ -86,7 +86,7 @@
     {
       "name": "Gehirn-Ansicht",
       "status": "ok",
-      "zuletzt": "2027-01-01T05:53:28Z"
+      "zuletzt": "2027-01-02T05:53:30Z"
     }
   ]
 }
